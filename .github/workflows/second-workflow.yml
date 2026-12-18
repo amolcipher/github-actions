@@ -5,10 +5,10 @@ jobs:
     runs-on: ubuntu-latest
     steps: 
     - name: welcome
-     run: echo "welcome to code step by setp"
+      run: echo "welcome to code step by setp"
 
   secondjob:
     runs-on: ubuntu-latest
     steps:
      - name: Bye
-      run: echo "bye bye please like videos"
+       run: echo "bye bye please like videos"
