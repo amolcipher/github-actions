@@ -25,7 +25,7 @@ jobs:
   needs: [validate-html, validate-js]
   
   runs-on: ubuntu-latest
-    steps:
+  steps:
       - name: get-repo-code
         uses: actions/checkout@v4
 
