@@ -20,4 +20,16 @@ jobs:
 
       - name: validate js files
         run: test -f script.js
-    
+
+  validate-js:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: get-repo-code
+        uses: actions/checkout@v4
+
+      - name: validate js files
+        run: node --check script.js
+
+      - name: validate html files
+        run: npx htmlhint index.html
