@@ -11,5 +11,5 @@ jobs:
       - name: Validate html files
         run: test -f index.html
       - name: validate js files
-        run: test -f script.js files
+        run: test -f script.js
     
